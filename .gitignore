@@ -1,0 +1,17 @@
+# Secret API Keys & Environment Files
+.env
+backend/.env
+*.env
+
+# Python Cache & Virtual Environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Flutter & Dart Build Files
+frontend/build/
+frontend/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
