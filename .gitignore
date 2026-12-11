@@ -15,3 +15,7 @@ frontend/build/
 frontend/.dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
+
+# Temporarily hidden until supervisor review
+/frontend
+/backend
